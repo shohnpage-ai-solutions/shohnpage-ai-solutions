@@ -66,4 +66,4 @@ Six projects, all built from scratch with made-up example data. No client work, 
 
 **Contact:** [shohntpm.com](https://shohntpm.com) or shohn.projectmanager@gmail.com
 
-[LinkedIn](https://www.linkedin.com/in/shohn-3896592b)
+[LinkedIn](https://www.linkedin.com/in/shohn-page-3896592b/)
