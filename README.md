@@ -17,7 +17,7 @@ Six projects, all built from scratch with made-up example data. No client work, 
     <td width="50%" valign="top" align="left">
       <a href="https://github.com/shohnpage-ai-solutions/ai-delivery-playbook"><img src="assets/thumbs/ai-delivery-playbook.png" alt="Delivery playbook templates diagram" width="100%"></a><br>
       <b><a href="https://github.com/shohnpage-ai-solutions/ai-delivery-playbook">ai-delivery-playbook</a></b><br>
-      <sub>Ready-to-use project templates for AI work</sub>
+      <sub>Ready-to-use project templates for AI work<br>Example: <a href="https://github.com/shohnpage-ai-solutions/ai-delivery-playbook/blob/main/examples/status-update-workflow.html">An AI status update with human sign-off</a></sub>
     </td>
     <td width="50%" valign="top" align="left">
       <a href="https://github.com/shohnpage-ai-solutions/agentic-workflow-case-studies"><img src="assets/thumbs/agentic-workflow-case-studies.png" alt="Evidence before done diagram" width="100%"></a><br>
