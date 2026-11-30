@@ -1,23 +1,69 @@
-# shohnpage-ai-solutions
+<p align="center">
+  <img src="assets/header-architecture.png" alt="Shohn Page, AI Solutions Architect and Technical Program Manager" width="100%">
+</p>
 
-Profile page for Shohn Page: AI Solutions Architect and Technical Program Manager.
+**I help teams get AI projects out of the pilot stage and into daily use, on time and under control.**
 
-**Who this is for:** project managers, team leads and anyone planning AI or automation work. No coding needed to read it.
+20+ years delivering IT infrastructure, AV and enterprise technology programs, and hands-on building AI agents and automations with Claude. Based in the Washington, DC area.
 
-## Quick start
+**Credentials:** PMP certified. NIH-sponsored Public Trust through 2029.
 
-1. TODO: first step.
-2. TODO: second step.
-3. TODO: third step.
+## Projects
 
-## What is in this repo
+Six projects, all built from scratch with made-up example data. No client work, no private information.
 
-TODO: a short table of contents with one plain-English line per item.
+<table>
+  <tr>
+    <td width="50%" valign="top" align="left">
+      <a href="https://github.com/shohnpage-ai-solutions/ai-delivery-playbook"><img src="assets/thumbs/ai-delivery-playbook.png" alt="Delivery playbook templates diagram" width="100%"></a><br>
+      <b><a href="https://github.com/shohnpage-ai-solutions/ai-delivery-playbook">ai-delivery-playbook</a></b><br>
+      <sub>Ready-to-use project templates for AI work</sub>
+    </td>
+    <td width="50%" valign="top" align="left">
+      <a href="https://github.com/shohnpage-ai-solutions/agentic-workflow-case-studies"><img src="assets/thumbs/agentic-workflow-case-studies.png" alt="Evidence before done diagram" width="100%"></a><br>
+      <b><a href="https://github.com/shohnpage-ai-solutions/agentic-workflow-case-studies">agentic-workflow-case-studies</a></b><br>
+      <sub>Case studies with diagrams and plain-English outcomes</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="left">
+      <a href="https://github.com/shohnpage-ai-solutions/job-pipeline-automation-concept"><img src="assets/thumbs/job-pipeline-automation-concept.png" alt="Job pipeline with a human approval gate" width="100%"></a><br>
+      <b><a href="https://github.com/shohnpage-ai-solutions/job-pipeline-automation-concept">job-pipeline-automation-concept</a></b><br>
+      <sub>An AI-assisted pipeline with human approval</sub>
+    </td>
+    <td width="50%" valign="top" align="left">
+      <a href="https://github.com/shohnpage-ai-solutions/claude-agent-skills-library"><img src="assets/thumbs/claude-agent-skills-library.png" alt="Agent skills diagram" width="100%"></a><br>
+      <b><a href="https://github.com/shohnpage-ai-solutions/claude-agent-skills-library">claude-agent-skills-library</a></b><br>
+      <sub>Reusable instructions and safeguards for AI agents</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="left">
+      <a href="https://github.com/shohnpage-ai-solutions/solution-architecture-gallery"><img src="assets/thumbs/solution-architecture-gallery.png" alt="Client portal architecture diagram" width="100%"></a><br>
+      <b><a href="https://github.com/shohnpage-ai-solutions/solution-architecture-gallery">solution-architecture-gallery</a></b><br>
+      <sub>Diagrams of common business system designs</sub>
+    </td>
+    <td width="50%" valign="top" align="left">
+      <a href="https://github.com/shohnpage-ai-solutions/engineering-lessons-log"><img src="assets/thumbs/engineering-lessons-log.png" alt="Lessons log diagram" width="100%"></a><br>
+      <b><a href="https://github.com/shohnpage-ai-solutions/engineering-lessons-log">engineering-lessons-log</a></b><br>
+      <sub>Short write-ups of mistakes caught and rules adopted</sub>
+    </td>
+  </tr>
+</table>
 
-## About the data
+## Selected work
 
-All example data in this repo is made up. Nothing here comes from a real client, employer or person.
+- **[Moving a client off a rented platform onto one they own](#)** `PLACEHOLDER: case page link`
+- **[An AI-assisted pipeline with human sign-off](#)** `PLACEHOLDER: case page link`
+- **[Rules that keep AI agents honest](#)** `PLACEHOLDER: case page link`
 
-## License
+## Work with me
 
-MIT. See [LICENSE](LICENSE).
+- **A project that keeps stalling.** I scope it, plan it, and run delivery until it works.
+- **A plan a busy executive can read in two minutes.** I write the charter, risks and status updates in plain English.
+- **AI agents that stay inside clear rules.** I design the workflow, the safeguards and the audit trail.
+- **A second pair of eyes before launch.** I review the plan, the risks and the handoff.
+
+**Contact:** [shohntpm.com](https://shohntpm.com) or shohn.projectmanager@gmail.com
+
+[LinkedIn](https://www.linkedin.com/in/shohn-3896592b)
