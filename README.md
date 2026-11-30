@@ -53,9 +53,9 @@ Six projects, all built from scratch with made-up example data. No client work, 
 
 ## Selected work
 
-- **[Moving a client off a rented platform onto one they own](#)** `PLACEHOLDER: case page link`
-- **[An AI-assisted pipeline with human sign-off](#)** `PLACEHOLDER: case page link`
-- **[Rules that keep AI agents honest](#)** `PLACEHOLDER: case page link`
+- **[Moving a client off a rented platform onto one they own](https://shohntpm.com/work/client-owned-platform/)**
+- **[An AI-assisted pipeline with human sign-off](https://shohntpm.com/work/ai-pipeline/)**
+- **[Rules that keep AI agents honest](https://shohntpm.com/work/agent-guardrails/)**
 
 ## Work with me
 
