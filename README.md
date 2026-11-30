@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header-architecture.png" alt="Shohn Page, AI Solutions Architect and Technical Program Manager" width="100%">
+  <img src="assets/header.png" alt="Control room strip with four instrument panels: tune dials, level faders, a signal scope and a patch matrix" width="100%">
 </p>
 
 **I help teams get AI projects out of the pilot stage and into daily use, on time and under control.**
